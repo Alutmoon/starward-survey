@@ -1,0 +1,1 @@
+{"description":"Starward Survey — an original space exploration game for the make.fun best-space-exploration-game bounty","license":"MIT","name":"starward-survey","scripts":{"build":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}
